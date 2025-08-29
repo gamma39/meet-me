@@ -1,0 +1,166 @@
+/*
+Website Colors
+#598B54 green
+#213520 dark green
+#61544B brown
+#E07F3D tan
+*/
+
+body {
+  margin: 0;
+}
+
+.libertinus-serif-display-regular {
+  font-family: 'Libertinus Serif Display', system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.nunito-sans-regular {
+  font-family: 'Nunito Sans', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings: 'wdth' 100, 'YTLC' 500;
+}
+
+header {
+  position: relative;
+}
+
+.container-header {
+  background-color: #598b54;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 4.5rem;
+  color: white;
+}
+
+h2 {
+  font-size: 2rem;
+}
+p {
+  font-size: 1rem;
+}
+
+.header-h2 {
+  font-size: 2rem;
+  margin: 0;
+  margin-top: 10px;
+  color: #335332;
+}
+
+.img-header {
+  height: 400px;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding-bottom: 50px;
+}
+
+.container-main {
+  margin-bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 50px;
+}
+
+.img-main {
+  height: 150px;
+  border-radius: 50%;
+}
+
+.container-footer {
+  background-color: #598b54;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.link-box {
+  margin-top: 50px;
+}
+
+.links-footer {
+  text-decoration: none;
+  color: #335332;
+  margin-left: 10px;
+  padding: 5px 10px;
+  font-size: 1rem;
+}
+
+.skills-intro {
+  margin-top: 150px;
+}
+
+.skills-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 40%;
+  margin: 50px 0 150px 0;
+}
+
+.skills-img {
+  height: 150px;
+  width: 150px;
+  float: left;
+  margin: 10px 50px 50px 0;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #213520;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+@media (max-width: 900px) {
+  body {
+    margin: 0 50px;
+  }
+  .text-box {
+    text-align: center;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+
+  .skills-box {
+    width: 80%;
+  }
+  .skills-img {
+    float: none;
+    margin: 50px 0 10px 0;
+  }
+
+  .img-header {
+    height: 200px;
+  }
+  .links-footer {
+    display: block;
+  }
+  .link-box {
+    margin-top: 10px;
+  }
+  .skills-intro {
+    margin-top: 50px;
+  }
+}
